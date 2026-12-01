@@ -1,6 +1,6 @@
 # Data handled by the ClipParse Android SDK
 
-Applies to version 1.2.0 and later. For an earlier version, see this file at that version's release tag. Last updated: November 2026.
+Applies to version 1.2.0 and later. For an earlier version, see this file at that version's release tag. Last updated: December 2026.
 
 This page lists what the SDK sends from a device and to whom, so you can fill in Google Play's Data safety form and your own privacy policy. It describes the SDK only: your app's other data practices are yours to declare. You remain responsible for the accuracy of your Data safety form.
 
@@ -30,7 +30,7 @@ For Instagram and TikTok links, the device requests the public post from Instagr
 
 The SDK sets no cookies. If your app installs an app-wide cookie handler, it applies to these requests as to any other.
 
-Recipe thumbnails are returned as links. If your app displays one, the image loads from TikTok's or Instagram's servers, under your app's own networking.
+Recipe thumbnails are returned as links. If your app displays one, the image loads from TikTok's, Instagram's, or YouTube's servers, under your app's own networking.
 
 ## What the SDK does not do
 

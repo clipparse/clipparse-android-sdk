@@ -1,8 +1,8 @@
 # ClipParse Android SDK
 
-The official ClipParse SDK for Android: add recipe import from TikTok and Instagram links to your Kotlin app. Pass a post's link and get back the recipe as structured data: the title, ingredients with quantities and units, ordered steps, timings and servings. Distributed as an Android library (AAR) on Maven Central.
+The official ClipParse SDK for Android: add recipe import from TikTok, Instagram, and YouTube Shorts links to your Kotlin app. Pass a post's link and get back the recipe as structured data: the title, ingredients with quantities and units, ordered steps, timings and servings. Distributed as an Android library (AAR) on Maven Central.
 
-- [Guide: import recipes from TikTok and Instagram links in an Android app](https://docs.clipparse.com/guides/import-recipes-from-tiktok-instagram-android), with a ViewModel and the share sheet
+- [Guide: import recipes from TikTok, Instagram, and YouTube Shorts links in an Android app](https://docs.clipparse.com/guides/import-recipes-from-tiktok-instagram-android), with a ViewModel and the share sheet
 - [Example app](https://github.com/clipparse/tiktok-instagram-recipe-import-compose): an open-source Jetpack Compose app that receives links from the share sheet
 - [API reference](https://docs.clipparse.com/): every recipe field and outcome
 - [Get a free API key](https://clipparse.com/get-free-key)
@@ -28,7 +28,7 @@ The SDK uses one permission, `INTERNET`, which it declares in its own manifest.
 
 You need a ClipParse API key: get a free one at [clipparse.com/get-free-key](https://clipparse.com/get-free-key). It takes seconds and doesn't require a credit card.
 
-Create a client with your API key, then extract a recipe from a TikTok or Instagram link. `extract` is a suspending function: call it from a coroutine. It is safe to call from the main thread.
+Create a client with your API key, then extract a recipe from a TikTok, Instagram, or YouTube Shorts link. `extract` is a suspending function: call it from a coroutine. It is safe to call from the main thread.
 
 ```kotlin
 import com.clipparse.sdk.ClipParseClient
@@ -68,7 +68,7 @@ try {
 } catch (e: ClipParseException) {
     when (e.code) {
         ClipParseErrorCode.PlatformUnsupported -> {
-            // Only TikTok and Instagram links are supported
+            // Only TikTok, Instagram, and YouTube Shorts links are supported
         }
         ClipParseErrorCode.PostUnavailable -> {
             // The post was deleted, is private, or doesn't exist
