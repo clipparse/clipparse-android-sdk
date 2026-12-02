@@ -18,7 +18,7 @@ Maven Central is already listed in the `repositories` block of most Android proj
 
 ```kotlin
 dependencies {
-    implementation("com.clipparse:clipparse-android-sdk:1.2.0")
+    implementation("com.clipparse:clipparse-android-sdk:1.3.0")
 }
 ```
 

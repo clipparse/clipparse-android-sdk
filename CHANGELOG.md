@@ -5,6 +5,17 @@ All notable changes to the ClipParse Android SDK will be documented in this file
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-03
+
+### Added
+
+- Support for Instagram photo posts and carousels.
+- Support for YouTube Shorts links.
+
+### Changed
+
+- More reliable Instagram extraction.
+
 ## [1.2.0] - 2026-11-23
 
 ### Added
@@ -36,6 +47,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `ClipParseException`, thrown on failure, with a `code` to tell errors apart, an `isRetryable` flag for transient failures, and `retryAfter` for when to try again.
 - [DATA_SAFETY.md](DATA_SAFETY.md), which lists what the SDK sends and to whom, to help fill in Google Play's Data safety form.
 
+[1.3.0]: https://github.com/clipparse/clipparse-android-sdk/releases/tag/1.3.0
 [1.2.0]: https://github.com/clipparse/clipparse-android-sdk/releases/tag/1.2.0
 [1.1.0]: https://github.com/clipparse/clipparse-android-sdk/releases/tag/1.1.0
 [1.0.0]: https://github.com/clipparse/clipparse-android-sdk/releases/tag/1.0.0
